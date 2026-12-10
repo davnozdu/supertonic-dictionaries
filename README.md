@@ -1,5 +1,7 @@
 # Supertonic dictionaries
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Pre-built pronunciation dictionaries for the [Supertonic Android](https://github.com/davnozdu/supertonic-android) fork. Each entry maps a lowercased word to its stressed form, with combining acute accents (`U+0301`) after stressed vowels — the format the model's text encoder consumes.
 
 Two distribution formats are available for every dictionary:
@@ -53,3 +55,13 @@ To look up a key: lowercase it, encode UTF-8, then binary-search the offsets tab
 ## Other languages
 
 Not provided yet. If you have a stress dictionary for any of the 31 Supertonic-3 languages in the `{"word": "wórd"}` shape with `U+0301`-style diacritics — open an issue or PR.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
